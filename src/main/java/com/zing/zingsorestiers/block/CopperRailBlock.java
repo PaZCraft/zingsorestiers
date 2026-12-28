@@ -19,7 +19,6 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.util.RandomSource;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
-
 import java.util.function.Function;
 
 public class CopperRailBlock extends Block implements SimpleWaterloggedBlock {
