@@ -192,6 +192,6 @@ tasks.named('processResources', ProcessResources) {
     inputs.property 'version', modVersion
 
     filesMatching('META-INF/neoforge.mods.toml') {
-        expand 'version': modVersion
+        expand replaceProperties
     }
 }
